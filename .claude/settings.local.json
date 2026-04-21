@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo \"GOOGLE_SHEETS_TAB=prospects\")",
+      "Bash(node scripts/test_pipeline.js)"
+    ]
+  }
+}

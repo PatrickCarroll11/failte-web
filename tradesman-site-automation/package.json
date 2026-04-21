@@ -1,0 +1,26 @@
+{
+  "name": "tradesman-site-automation",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Automated tradesman website builder using Claude + GitHub Pages + Google Sheets",
+  "scripts": {
+    "research": "node agents/research_agent.js",
+    "build-site": "node agents/site_builder_agent.js",
+    "photos": "node agents/photo_agent.js",
+    "branding": "node agents/branding_agent.js",
+    "pipeline": "node scripts/run_full_pipeline.js",
+    "test": "node scripts/test_pipeline.js",
+    "setup": "node scripts/setup_template.js",
+    "watch": "node watch_sheets.js",
+    "photo-processor": "uvicorn api.photo_processor:app --port 8001 --reload"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.54.0",
+    "@octokit/rest": "^21.1.1",
+    "axios": "^1.9.0",
+    "dotenv": "^16.5.0",
+    "form-data": "^4.0.2",
+    "googleapis": "^148.0.0",
+    "openai": "^4.104.0"
+  }
+}
